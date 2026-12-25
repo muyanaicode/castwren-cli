@@ -1,0 +1,10 @@
+{
+  "name": "castwren",
+  "version": "0.2.0",
+  "description": "Schedule and adapt posts across 18 China & Global social platforms via Castwren 24/7 Remote MCP (10 annotated tools, safe LinkedIn OAuth, $0 X link-tax routing, and live Channel C static residential IP slots).",
+  "mcpServers": {
+    "castwren": {
+      "httpUrl": "https://cast.pulseagent.io/mcp"
+    }
+  }
+}

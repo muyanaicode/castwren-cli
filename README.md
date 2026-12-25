@@ -3,12 +3,15 @@
 **Schedule across 18 China & Global social platforms from Claude, ChatGPT, Cursor, Codex, or your terminal — even when your laptop sleeps.**
 
 [![Remote MCP](https://img.shields.io/badge/MCP-2025--06--18%20Streamable%20HTTP-0f766e)](https://cast.pulseagent.io/mcp)
+[![PostPilot Cloud / Castwren MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Castwren&connectorUrl=https%3A%2F%2Fcast.pulseagent.io%2Fmcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node](https://img.shields.io/badge/Node-%3E%3D20-339933)](https://nodejs.org)
 
 - **Web App & 7-Day Trial**: https://cast.pulseagent.io
-- **Remote MCP Endpoint**: `https://cast.pulseagent.io/mcp` (OAuth 2.1 DCR + PKCE S256)
+- **Remote MCP Endpoint**: `https://cast.pulseagent.io/mcp` (OAuth 2.1 DCR + PKCE S256 · 10 annotated tools)
+- **Glama MCP Connector**: https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud
+- **MCP Server Card (SEP-1649)**: https://cast.pulseagent.io/.well-known/mcp/server-card.json
 - **Free X API $0.20 Link-Tax Calculator**: https://cast.pulseagent.io/x-tax-calculator
 - **25% Recurring Partner Program**: https://cast.pulseagent.io/partners
 - **llms.txt**: https://cast.pulseagent.io/llms.txt
@@ -60,17 +63,20 @@ Connect directly in Claude Connectors, ChatGPT Connectors, or any MCP `2025-06-1
 - **Protected Resource Metadata**: `https://cast.pulseagent.io/.well-known/oauth-protected-resource`
 - **Authorization Server Metadata**: `https://cast.pulseagent.io/.well-known/oauth-authorization-server`
 
-### Available Remote MCP Tools (7)
+### Available Remote MCP Tools (10 Annotated Tools)
 
 | Tool | Read-Only | Description |
 | --- | :---: | --- |
-| `list_connected_channels` | Yes | List the 18 core channels and current connection status |
-| `get_publish_queue` | Yes | Inspect queued, awaiting-approval, scheduled, and failed jobs |
-| `get_credits_balance` | Yes | Check monthly AI credits and active plan status |
-| `schedule_post` | No | Queue posts with safe LinkedIn OAuth enforcement and X link-tax routing |
-| `adapt_content_multilingual` | No | Adapt copy faithfully across languages and channel limits |
-| `create_approval_link` | No | Generate a zero-login mobile review link (`/approve/:token`) |
-| `retry_failed_job` | No | Re-queue failed jobs cleanly after reconnecting a session |
+| `list_connected_channels` | Yes | List the 18 core channels with execution tier (Cloud OAuth, Local Companion, or Cloud Static Residential IP) and live connection status |
+| `get_publish_queue` | Yes | Inspect queued, awaiting-approval, scheduled, native-scheduled, succeeded, and failed jobs |
+| `get_credits_balance` | Yes | Check monthly AI credits, trial expiry, and active plan status |
+| `check_hybrid_routing` | Yes | Preview 3-tier hybrid routing, LinkedIn protection, X `$0.20` link-tax savings, and live local companion / residential slot readiness |
+| `list_cloud_residential_slots` | Yes | List 24/7 Cloud Static Residential IP container slots and live runner presence (credentials strictly redacted) |
+| `schedule_post` | No | Queue posts with 3-tier hybrid routing, safe LinkedIn OAuth enforcement, and `$0` X link-tax routing |
+| `adapt_content_multilingual` | No | Adapt copy faithfully across target languages, tones, and channel limits |
+| `create_approval_link` | No | Generate a zero-login shareable review link (`/approve/:token`) for teammates or clients |
+| `retry_failed_job` | No | Re-queue failed or cancelled jobs cleanly after reconnecting a session |
+| `provision_cloud_residential_slot` | No | Provision a 24/7 Cloud Static Residential IP slot (managed Bright Data Static ISP or BYO static HTTP/SOCKS5 proxy, AES-256-GCM encrypted; LinkedIn strictly locked to Official Cloud OAuth) |
 
 ### CLI Commands
 
@@ -101,8 +107,14 @@ castwren schedule \
 - **Growth**: `$89/mo` (`$66.75/mo` billed annually, -25%)
 - **Scale**: `$199/mo` (`$149.25/mo` billed annually, -25%)
 - 7-day opt-out card trial, cancel anytime in Stripe Billing Portal, strict HTTP 402 credit metering.
-- **24/7 Cloud Residential Browser Slot** (`+$9/account/mo`): **Waitlist only** until validated by 20 confirmed pre-orders.
+- **24/7 Channel C Cloud Static Residential IP Slot** (`+$9/account/mo`, **Live**; 1 trial slot included in Scale): Run Xiaohongshu, Douyin, WeChat Channels, Bilibili, Zhihu, Weibo, Reddit, Substack, or X link posts 24/7 on a dedicated sticky static residential IP (managed ISP or BYO HTTP/SOCKS5, AES-256-GCM encrypted) with automatic offline failover when your laptop sleeps. LinkedIn remains strictly locked to Official Cloud OAuth.
 - **Partner Program**: **25% recurring commission** (`$9.75`–`$49.75/mo` per active customer) — https://cast.pulseagent.io/partners
+
+## Glama MCP Connector
+
+[![PostPilot Cloud / Castwren MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud)
+
+Inspect live tool schemas and endpoint status on [Glama MCP](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud) (`io.pulseagent/postpilot-cloud`).
 
 ## Tests
 
