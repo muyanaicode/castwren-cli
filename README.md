@@ -3,6 +3,7 @@
 **Schedule across 18 China & Global social platforms from Claude, ChatGPT, Cursor, Codex, or your terminal — even when your laptop sleeps.**
 
 [![Remote MCP](https://img.shields.io/badge/MCP-2025--06--18%20Streamable%20HTTP-0f766e)](https://cast.pulseagent.io/mcp)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Castwren&connectorUrl=https%3A%2F%2Fcast.pulseagent.io%2Fmcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node](https://img.shields.io/badge/Node-%3E%3D20-339933)](https://nodejs.org)
 
