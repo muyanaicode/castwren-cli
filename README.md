@@ -3,6 +3,7 @@
 **Schedule across 18 China & Global social platforms from Claude, ChatGPT, Cursor, Codex, or your terminal — even when your laptop sleeps.**
 
 [![Remote MCP](https://img.shields.io/badge/MCP-2025--06--18%20Streamable%20HTTP-0f766e)](https://cast.pulseagent.io/mcp)
+[![Castwren MCP server](https://glama.ai/mcp/servers/muyanaicode/castwren-cli/badges/score.svg)](https://glama.ai/mcp/servers/muyanaicode/castwren-cli)
 [![PostPilot Cloud / Castwren MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Castwren&connectorUrl=https%3A%2F%2Fcast.pulseagent.io%2Fmcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -110,11 +111,12 @@ castwren schedule \
 - **24/7 Channel C Cloud Static Residential IP Slot** (`+$9/account/mo`, **Live**; 1 trial slot included in Scale): Run Xiaohongshu, Douyin, WeChat Channels, Bilibili, Zhihu, Weibo, Reddit, Substack, or X link posts 24/7 on a dedicated sticky static residential IP (managed ISP or BYO HTTP/SOCKS5, AES-256-GCM encrypted) with automatic offline failover when your laptop sleeps. LinkedIn remains strictly locked to Official Cloud OAuth.
 - **Partner Program**: **25% recurring commission** (`$9.75`–`$49.75/mo` per active customer) — https://cast.pulseagent.io/partners
 
-## Glama MCP Connector
+## Glama MCP Server & Connector
 
+[![Castwren MCP server](https://glama.ai/mcp/servers/muyanaicode/castwren-cli/badges/score.svg)](https://glama.ai/mcp/servers/muyanaicode/castwren-cli)
 [![PostPilot Cloud / Castwren MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud)
 
-Inspect live tool schemas and endpoint status on [Glama MCP](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud) (`io.pulseagent/postpilot-cloud`).
+Browse Castwren's tools, check its quality score, or test the server online with [Glama MCP Inspector](https://glama.ai/mcp/servers/muyanaicode/castwren-cli) and [Glama Connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud) (`io.pulseagent/postpilot-cloud`).
 
 ## Tests
 
