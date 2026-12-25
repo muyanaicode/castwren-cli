@@ -1,0 +1,22 @@
+{
+  "name": "castwren",
+  "version": "0.1.0",
+  "description": "Open-core CLI and local MCP config generator for Castwren — schedule across 18 China & Global platforms.",
+  "type": "module",
+  "bin": {
+    "castwren": "./bin/castwren.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/cli.test.mjs",
+    "check": "node --check bin/castwren.mjs src/cli.mjs src/config.mjs src/api.mjs src/mcp-config.mjs src/format.mjs tests/cli.test.mjs"
+  },
+  "license": "MIT"
+}

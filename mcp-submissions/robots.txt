@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Disallow: /app
+Disallow: /approve/
+Disallow: /api/
+Disallow: /oauth/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://cast.pulseagent.io/sitemap.xml

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.castwren/publisher",
+  "description": "Hybrid cloud + local companion publishing across 18 China & Global platforms with Remote MCP, safe LinkedIn OAuth, and $0 X link fees.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/muyanaicode/castwren-cli",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "0.1.0"
+  },
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://cast.pulseagent.io/mcp"
+    }
+  ],
+  "protocol_version": "2025-06-18",
+  "authentication": {
+    "type": "oauth2.1",
+    "discovery_url": "https://cast.pulseagent.io/.well-known/oauth-protected-resource",
+    "authorization_server_url": "https://cast.pulseagent.io/.well-known/oauth-authorization-server"
+  },
+  "tools": [
+    { "name": "list_connected_channels", "readOnly": true },
+    { "name": "schedule_post", "readOnly": false },
+    { "name": "adapt_content_multilingual", "readOnly": false },
+    { "name": "get_publish_queue", "readOnly": true },
+    { "name": "create_approval_link", "readOnly": false },
+    { "name": "retry_failed_job", "readOnly": false },
+    { "name": "get_credits_balance", "readOnly": true }
+  ],
+  "homepage": "https://cast.pulseagent.io",
+  "support": "support@pulseagent.io"
+}

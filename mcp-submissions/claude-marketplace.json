@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cast.pulseagent.io/schemas/claude-marketplace.v1.json",
+  "name": "castwren",
+  "displayName": "Castwren",
+  "version": "0.1.0",
+  "summary": "Schedule and publish across 18 China and Global platforms from Claude — 24/7 cloud OAuth, safe LinkedIn publishing, and $0 X link fees.",
+  "description": "Connect Castwren once via OAuth 2.1 Remote MCP (2025-06-18). Ask Claude to check connected channels, adapt drafts into multiple languages, schedule posts across China 7 (Xiaohongshu, WeChat Channels, Douyin, Bilibili, Zhihu, Weibo, Certified WeChat Official Account) and Global 11 (LinkedIn, YouTube, Instagram, Facebook Pages, Threads, Pinterest, TikTok, X, Reddit, Substack, Bluesky), generate zero-login team approval links, and review credit balance. LinkedIn always routes through Official OAuth for account safety. External links on X automatically save $0.20/post.",
+  "vendor": {
+    "name": "Castwren",
+    "url": "https://cast.pulseagent.io",
+    "supportEmail": "support@pulseagent.io"
+  },
+  "categories": [
+    "marketing",
+    "social-media",
+    "productivity",
+    "cross-border"
+  ],
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://cast.pulseagent.io/mcp",
+    "protocolVersion": "2025-06-18"
+  },
+  "authentication": {
+    "type": "oauth2.1",
+    "protectedResourceMetadata": "https://cast.pulseagent.io/.well-known/oauth-protected-resource",
+    "authorizationServerMetadata": "https://cast.pulseagent.io/.well-known/oauth-authorization-server",
+    "dynamicClientRegistration": true,
+    "scopes": [
+      "mcp:read",
+      "mcp:write",
+      "offline_access"
+    ]
+  },
+  "tools": [
+    "list_connected_channels",
+    "schedule_post",
+    "adapt_content_multilingual",
+    "get_publish_queue",
+    "create_approval_link",
+    "retry_failed_job",
+    "get_credits_balance"
+  ],
+  "legal": {
+    "termsUrl": "https://cast.pulseagent.io/terms",
+    "privacyUrl": "https://cast.pulseagent.io/privacy",
+    "documentationUrl": "https://cast.pulseagent.io/#how-it-works"
+  },
+  "pricing": {
+    "model": "subscription_plus_credits",
+    "currency": "USD",
+    "trialDays": 7,
+    "plans": [
+      { "name": "Starter", "monthlyUsd": 39, "annualMonthlyUsd": 29.25, "annualTotalUsd": 351 },
+      { "name": "Growth", "monthlyUsd": 89, "annualMonthlyUsd": 66.75, "annualTotalUsd": 801 },
+      { "name": "Scale", "monthlyUsd": 199, "annualMonthlyUsd": 149.25, "annualTotalUsd": 1791 }
+    ]
+  },
+  "iconUrl": "https://cast.pulseagent.io/icon-512.png"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.pulseagent/castwren",
+  "title": "Castwren Hybrid Publishing Cloud",
+  "description": "Schedule 18 China & Global platforms via Remote MCP. Safe LinkedIn OAuth & $0 X link fees.",
+  "version": "0.1.0",
+  "websiteUrl": "https://cast.pulseagent.io",
+  "repository": {
+    "url": "https://github.com/muyanaicode/castwren-cli",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cast.pulseagent.io/mcp"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Castwren",
+  "name_for_model": "castwren_publisher",
+  "description_for_human": "Schedule and publish across 18 China & Global platforms with safe LinkedIn sign-in, $0 X link fees, and team approval links.",
+  "description_for_model": "Use Castwren to list connected China (7) and Global (11) social channels, adapt posts into multiple languages using workspace credits, schedule posts with automatic hybrid routing (LinkedIn forced to Official Cloud OAuth; X external URLs protected from $0.20/post link tax via local companion or first-comment CTA; China platforms using native creator scheduling when booked ahead), inspect the publish queue, retry failed jobs, create zero-login team approval links, and check remaining AI credits.",
+  "mcp": {
+    "protocol_version": "2025-06-18",
+    "transport": "streamable-http",
+    "endpoint": "https://cast.pulseagent.io/mcp"
+  },
+  "auth": {
+    "type": "oauth",
+    "authorization_server_metadata_url": "https://cast.pulseagent.io/.well-known/oauth-authorization-server",
+    "protected_resource_metadata_url": "https://cast.pulseagent.io/.well-known/oauth-protected-resource",
+    "client_registration_endpoint": "https://cast.pulseagent.io/oauth/register",
+    "authorization_url": "https://cast.pulseagent.io/oauth/authorize",
+    "token_url": "https://cast.pulseagent.io/oauth/token",
+    "pkce_required": true,
+    "scopes": [
+      "mcp:read",
+      "mcp:write",
+      "offline_access"
+    ]
+  },
+  "capabilities": [
+    {
+      "name": "list_connected_channels",
+      "description": "List the workspace's connected accounts and supported Top-18 China and Global channels."
+    },
+    {
+      "name": "schedule_post",
+      "description": "Schedule or queue a post with automatic Cloud OAuth, Local Companion, or Native Schedule routing."
+    },
+    {
+      "name": "adapt_content_multilingual",
+      "description": "Adapt a draft for target platforms and languages using workspace AI credits."
+    },
+    {
+      "name": "get_publish_queue",
+      "description": "Read scheduled, awaiting-approval, published, and failed publishing jobs."
+    },
+    {
+      "name": "create_approval_link",
+      "description": "Generate a zero-login shareable review link so teammates can approve or request edits."
+    },
+    {
+      "name": "retry_failed_job",
+      "description": "Re-queue a failed publishing job after resolving account session issues."
+    },
+    {
+      "name": "get_credits_balance",
+      "description": "Check plan tier, trial status, monthly allowance, and available AI credits."
+    }
+  ],
+  "logo_url": "https://cast.pulseagent.io/icon-512.png",
+  "contact_email": "support@pulseagent.io",
+  "legal_info_url": "https://cast.pulseagent.io/terms",
+  "privacy_policy_url": "https://cast.pulseagent.io/privacy"
+}

@@ -1,0 +1,42 @@
+# Castwren
+
+> Publish across 18 China and Global social platforms from one calm cloud workspace or directly inside Claude and ChatGPT — with safe LinkedIn official sign-in, $0 X link fees, native China creator scheduling, and zero-login team approvals.
+
+## Core Product
+
+- **Website**: https://cast.pulseagent.io
+- **Cloud Workspace**: https://cast.pulseagent.io/app
+- **X Link-Tax & ROI Calculator**: https://cast.pulseagent.io/x-tax-calculator
+- **Partner Program (25% Recurring)**: https://cast.pulseagent.io/partners
+- **Remote Assistant Endpoint (MCP 2025-06-18, Streamable HTTP + OAuth 2.1)**: https://cast.pulseagent.io/mcp
+- **OAuth Protected Resource Metadata**: https://cast.pulseagent.io/.well-known/oauth-protected-resource
+- **OAuth Authorization Server Metadata**: https://cast.pulseagent.io/.well-known/oauth-authorization-server
+- **Support**: support@pulseagent.io
+
+## Supported 18 Core Platforms
+
+- **China (7 core)**: Xiaohongshu (RedNote), WeChat Channels, Douyin, Bilibili, Zhihu, Weibo, Certified WeChat Official Account.
+- **Global (11 core)**: LinkedIn, YouTube, Instagram, Facebook Pages, Threads, Pinterest, TikTok, X, Reddit, Substack, Bluesky.
+
+## Three-Tier Hybrid Routing
+
+1. **Tier A — Cloud OAuth 24/7**: Encrypted official sign-in runs even when your laptop is closed. LinkedIn is locked to Tier A to prevent browser-extension bans. Covers LinkedIn, YouTube, Instagram, Facebook Pages, Threads, Pinterest, TikTok, X (without links), Bluesky, and Certified WeChat Official Account.
+2. **Tier B — Optional Local Companion**: Safely publishes to Xiaohongshu, WeChat Channels, Douyin, Bilibili, Zhihu, Weibo, Reddit, Substack, and X posts containing external URLs (saving X's $0.20/post link API charge). Xiaohongshu, WeChat Channels, Douyin, and Bilibili schedule natively inside the creator studio when booked ahead.
+3. **Tier C — Optional 24/7 Cloud Residential Slot (Early Access Waitlist)**: +$9/account/month add-on for an isolated cloud browser with a dedicated static residential IP.
+
+## Pricing (USD)
+
+- **Starter**: $39/month ($29.25/month billed $351 annually, -25%) — 8 accounts, 500 monthly AI credits, 7-day card trial.
+- **Growth**: $89/month ($66.75/month billed $801 annually, -25%) — 25 accounts, 2,000 monthly AI credits, 7-day card trial.
+- **Scale**: $199/month ($149.25/month billed $1,791 annually, -25%) — 100 accounts, 6,000 monthly AI credits, 7-day card trial.
+- **Channel C Add-on**: +$9/account/month (early-access waitlist).
+
+## Available Remote MCP Tools
+
+- `list_connected_channels`: List connected accounts and supported Top-18 platforms.
+- `schedule_post`: Schedule or queue a post with smart hybrid routing and X link-tax protection.
+- `adapt_content_multilingual`: Adapt drafts into multiple languages using workspace AI credits.
+- `get_publish_queue`: Inspect scheduled, pending-approval, published, and failed posts.
+- `create_approval_link`: Generate a zero-login shareable team approval link.
+- `retry_failed_job`: Retry a failed publishing job.
+- `get_credits_balance`: Check plan tier, trial status, and available AI credits.
