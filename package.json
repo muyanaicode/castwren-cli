@@ -1,5 +1,6 @@
 {
   "name": "castwren",
+  "mcpName": "io.github.muyanaicode/castwren",
   "version": "0.1.0",
   "description": "Open-core CLI and local MCP config generator for Castwren — schedule across 18 China & Global platforms.",
   "type": "module",
