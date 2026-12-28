@@ -2,6 +2,8 @@
 
 **Schedule across 18 China & Global social platforms from Claude, ChatGPT, Cursor, Codex, or your terminal — even when your laptop sleeps.**
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-muyanaicode-castwren-cli-9b1816f9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-muyanaicode-castwren-cli-9b1816f9)
+
 [![Remote MCP](https://img.shields.io/badge/MCP-2025--06--18%20Streamable%20HTTP-0f766e)](https://cast.pulseagent.io/mcp)
 [![Castwren MCP server](https://glama.ai/mcp/servers/muyanaicode/castwren-cli/badges/score.svg)](https://glama.ai/mcp/servers/muyanaicode/castwren-cli)
 [![PostPilot Cloud / Castwren MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/postpilot-cloud)
